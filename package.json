@@ -1,0 +1,14 @@
+{
+  "name": "websocket-match-rooms",
+  "version": "1.0.0",
+  "description": "Two-player WebSocket match rooms with reconnects and fair forfeits",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "dependencies": { "ws": "^8.18.0" }
+}
